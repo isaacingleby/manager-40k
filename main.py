@@ -14,6 +14,7 @@ class DiceManager:
     def __init__(self, num_rolls: int, reroll: bool = False):
         self.num_rolls = num_rolls
         self.reroll = reroll
+        self.results: list[int] = []
 
     def __str__(self) -> str:
         return f"Rolls: {self.num_rolls}"
